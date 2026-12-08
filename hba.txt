@@ -1,4 +1,8 @@
 This is my first git code, please ignore if already exists
 This is my second git code.
 Assalamu Alaikum, this is me Hasan Bin Aslam
+<<<<<<< HEAD
 This is balkhair
+=======
+Hi I have just added this msg to use Cherry-pick command
+>>>>>>> 1194cd4 (added one line to check cherry-pick cmd)
